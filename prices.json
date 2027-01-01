@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-31 21:46 KST",
+  "updated": "2027-01-01 13:18 KST",
   "historic": [
-    {
-      "date": "2026-07-08",
-      "time": "10:21",
-      "prices": {
-        "367760": {
-          "market": "KR",
-          "price": null,
-          "prev": null,
-          "name": "",
-          "currency": "KRW",
-          "ok": false
-        },
-        "SPY": {
-          "market": "US",
-          "price": 747.71,
-          "prev": 744.78,
-          "name": "State Street SPDR S&P 500 ETF Trust",
-          "currency": "USD",
-          "ok": true
-        }
-      }
-    },
     {
       "date": "2026-07-08",
       "time": "13:55",
@@ -8025,6 +8003,28 @@
           "market": "US",
           "price": 729.61,
           "prev": 738.58,
+          "name": "State Street SPDR S&P 500 ETF Trust",
+          "currency": "USD",
+          "ok": true
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:18",
+      "prices": {
+        "367760": {
+          "market": "KR",
+          "price": null,
+          "prev": null,
+          "name": "",
+          "currency": "KRW",
+          "ok": false
+        },
+        "SPY": {
+          "market": "US",
+          "price": 723.41,
+          "prev": 736.27,
           "name": "State Street SPDR S&P 500 ETF Trust",
           "currency": "USD",
           "ok": true
